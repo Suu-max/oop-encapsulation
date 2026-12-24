@@ -1,0 +1,11 @@
+{
+  "name": "oop-encapsulation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Інкапсуляція в JavaScript на прикладі транспортного засобу",
+  "main": "vehicle.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test vehicle.test.js"
+  }
+}

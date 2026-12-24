@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Інкапсуляція в JavaScript</title>
+    <style>
+        body { margin: 0; background: #f1f5f9; color: #13253c; font: 16px/1.5 system-ui, sans-serif; }
+        main { max-width: 42rem; margin: 5vh auto; padding: 0 1rem; }
+        small { color: #066355; font-weight: 700; letter-spacing: .12em; }
+        h1 { margin: .3rem 0 1.2rem; line-height: 1.2; font-size: clamp(1.6rem, 5vw, 2.3rem); }
+        pre { background: #102337; color: #effaff; border-left: 5px solid #17b599;
+              padding: 1.3rem; border-radius: .6rem; white-space: pre-wrap; font: 1rem/1.6 monospace; }
+    </style>
+</head>
+<body>
+<main>
+    <small>JAVASCRIPT CORE · ООП</small>
+    <h1>Інкапсуляція в JavaScript</h1>
+    <p>Якщо спробувати зменшити пробіг автомобіля, метод <code>SetMileage</code> відхилить зміну. Перевіримо, яке значення поверне <code>GetMileage</code>.</p>
+    <pre id="result"></pre>
+</main>
+<script src="./vehicle.js"></script>
+<script src="./index.js"></script>
+</body>
+</html>
